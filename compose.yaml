@@ -1,0 +1,31 @@
+name: drpi
+
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: drpi:local
+    ports:
+      - "8000:8000"
+    environment:
+      DRPI_ENVIRONMENT: production
+      DRPI_DEMO_MODE: "true"
+      DRPI_DATABASE_URL: sqlite:////app/data/drpi.db
+      DRPI_CACHE_DIR: /app/data/cache
+      DRPI_SEED_DIR: /app/backend/data/seed
+      DRPI_ALLOWED_ORIGINS: http://localhost:8000,http://127.0.0.1:8000
+    volumes:
+      - drpi-data:/app/data
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,noexec,nosuid
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    init: true
+    restart: unless-stopped
+
+volumes:
+  drpi-data:

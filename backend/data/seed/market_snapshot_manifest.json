@@ -1,0 +1,56 @@
+{
+  "files": {
+    "defense_budgets.csv": {
+      "bytes": 8880,
+      "sha256": "d56ea285b79761d02ba92b470672445c2a76f1c2555f5b8f8de1f4f0ccab05e1"
+    },
+    "events.csv": {
+      "bytes": 663,
+      "sha256": "cbd5c64565f99372e5b8fed599ed869924d16ee01fa062c998d5cd163cdeb95e"
+    },
+    "fundamentals_backlog.csv": {
+      "bytes": 2382,
+      "sha256": "074d18cc0988ad51a6f1aa8fde5058f215aee851e3b5529c32f29e46c8c17f83"
+    },
+    "market_data.csv.gz": {
+      "bytes": 620938,
+      "sha256": "f542d36f046652633c1abf0bbe1bcc2e118ad38585920d5bd9a3e4e829101063"
+    },
+    "profiles.csv": {
+      "bytes": 1901,
+      "sha256": "16eecab70a8b848242157ef4fc13fc840ca69524d1eb4030ff89c7beb77bac0d"
+    },
+    "statements.csv": {
+      "bytes": 5139,
+      "sha256": "a4a739c1acbe9ef09f5ede7978136d37250ecd1d511928c0e330ab17544cd577"
+    }
+  },
+  "generated_at": "2026-07-27T01:05:18.176837+00:00",
+  "parameters": {
+    "end_exclusive": "2026-07-27",
+    "interval": "1d",
+    "start": "2017-01-01",
+    "tickers": [
+      "BA.L",
+      "GD",
+      "ITA",
+      "LMT",
+      "NOC",
+      "RHM.DE",
+      "RTX",
+      "SPY",
+      "XAR"
+    ]
+  },
+  "provider": "Yahoo Finance / yfinance",
+  "provider_caveat": "No guaranteed reliability or institutional point-in-time accuracy.",
+  "row_counts": {
+    "defense_budgets": 48,
+    "events": 2,
+    "fundamentals_backlog": 6,
+    "market_data": 22230,
+    "profiles": 9,
+    "statements": 26
+  },
+  "schema_version": "1.0"
+}

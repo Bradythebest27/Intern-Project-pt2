@@ -1,0 +1,3 @@
+date,event,category,source,source_url,notes
+2022-02-24,Russia invades Ukraine,Ukraine War,NATO,https://www.nato.int/cps/en/natohq/official_texts_192404.htm,"NATO statement issued 24 February 2022 condemning Russia's full-scale invasion of Ukraine. Structural-break date used throughout DRPI."
+2023-10-07,Israel-Hamas war begins,Middle East,United Nations Secretary-General,https://www.un.org/sg/en/content/sg/statement/2023-10-07/statement-attributable-the-spokesperson-for-the-secretary-general-%E2%80%93-the-middle-east,"UN statement dated 7 October 2023 addressing attacks from Gaza and escalation in Israel; event label is a concise registry description."

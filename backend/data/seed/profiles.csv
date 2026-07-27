@@ -1,0 +1,10 @@
+ticker,name,quote_type,category,fund_family,market_cap,total_assets,nav_price,fund_yield,trailing_pe,forward_pe,ev_revenue,ev_ebitda,profit_margin,operating_margin,revenue_growth,beta,beta_3y,currency,source,fetched_at
+BA.L,BAE Systems plc,EQUITY,,,57771651072.0,,,,28.985292,20.867964,2.288,18.073,0.07277,0.10146,0.067,-0.066,,GBP,Yahoo Finance / yfinance,2026-07-27T01:05:14.579188+00:00
+GD,General Dynamics Corporation,EQUITY,,,104588869632.0,,,,24.3239,21.227943,2.056,17.051,0.08068,0.10541,0.103,0.338,,USD,Yahoo Finance / yfinance,2026-07-27T01:05:14.579188+00:00
+ITA,iShares U.S. Aerospace & Defense ETF,ETF,Industrials,iShares,,14444112896.0,240.16063,0.0044,38.00561,,,,,,,,0.98,USD,Yahoo Finance / yfinance,2026-07-27T01:05:14.579188+00:00
+LMT,Lockheed Martin Corporation,EQUITY,,,134458687488.0,,,,21.50609,18.107157,1.963,15.62,0.08163,0.119569995,0.105,0.113,,USD,Yahoo Finance / yfinance,2026-07-27T01:05:14.579188+00:00
+NOC,Northrop Grumman Corporation,EQUITY,,,77032251392.0,,,,17.241335,17.859024,2.14,12.65,0.104820006,0.11604,0.051,-0.102,,USD,Yahoo Finance / yfinance,2026-07-27T01:05:14.579188+00:00
+RHM.DE,Rheinmetall AG,EQUITY,,,48291995648.0,,,,45.669014,19.287838,4.944,24.532,0.071779996,0.09082,0.077,0.427,,EUR,Yahoo Finance / yfinance,2026-07-27T01:05:14.579188+00:00
+RTX,RTX Corporation,EQUITY,,,286789435392.0,,,,37.463028,27.367785,3.413,20.076,0.08276,0.12696,0.145,0.298,,USD,Yahoo Finance / yfinance,2026-07-27T01:05:14.579188+00:00
+SPY,State Street SPDR S&P 500 ETF Trust,ETF,Large Blend,State Street Investment Management,,781188857856.0,738.807,0.0101,26.579433,,,,,,,,1.0,USD,Yahoo Finance / yfinance,2026-07-27T01:05:14.579188+00:00
+XAR,State Street SPDR S&P Aerospace & Defense ETF,ETF,Industrials,State Street Investment Management,,6468274688.0,269.05887,0.0028,37.028645,,,,,,,,1.26,USD,Yahoo Finance / yfinance,2026-07-27T01:05:14.579188+00:00

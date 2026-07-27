@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "drpi-backend"
+version = "0.1.0"
+description = "FastAPI data and analytics service for Defense Risk Premium Intelligence"
+requires-python = ">=3.12"
+dependencies = [
+  "alembic>=1.15,<2",
+  "fastapi>=0.116,<1",
+  "httpx>=0.28,<1",
+  "numpy>=2.2,<3",
+  "pandas>=2.2,<3",
+  "pip-audit>=2.7,<3",
+  "pydantic>=2.11,<3",
+  "pydantic-settings>=2.9,<3",
+  "python-dotenv>=1.1,<2",
+  "sqlalchemy>=2.0,<3",
+  "uvicorn[standard]>=0.35,<1",
+  "yfinance>=0.2.65,<1"
+]
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.17,<2",
+  "pandas-stubs>=2.2,<3",
+  "pypdf>=6.14,<7",
+  "pytest>=9.0.3,<10",
+  "pytest-cov>=6.2,<7",
+  "pytest-asyncio>=1.1,<2",
+  "ruff>=0.12,<1"
+]
+postgres = ["psycopg[binary]>=3.2,<4"]
+redis = ["redis>=6.2,<7"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["app"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-markers --strict-config"
+asyncio_mode = "auto"
+
+[tool.ruff]
+target-version = "py312"
+line-length = 100
+extend-exclude = ["alembic/versions"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+plugins = ["pydantic.mypy"]
+exclude = ["alembic"]
+warn_unused_ignores = false

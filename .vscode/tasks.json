@@ -1,0 +1,73 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "DRPI: Setup",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "setup"],
+      "problemMatcher": []
+    },
+    {
+      "label": "DRPI: Dev",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "dev"],
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "DRPI: Validate",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "check"],
+      "problemMatcher": ["$tsc", "$eslint-stylish"],
+      "group": { "kind": "build", "isDefault": true }
+    },
+    {
+      "label": "DRPI: Backend Tests",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "test:backend"],
+      "problemMatcher": []
+    },
+    {
+      "label": "DRPI: Frontend Tests",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "test:frontend"],
+      "problemMatcher": []
+    },
+    {
+      "label": "DRPI: Browser Tests",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "test:e2e"],
+      "problemMatcher": []
+    },
+    {
+      "label": "DRPI: Screenshots",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "screenshots"],
+      "problemMatcher": []
+    },
+    {
+      "label": "DRPI: Dependency Audit",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "audit"],
+      "problemMatcher": []
+    },
+    {
+      "label": "DRPI: Docker Compose",
+      "type": "shell",
+      "command": "docker",
+      "args": ["compose", "up", "--build"],
+      "isBackground": true,
+      "problemMatcher": [],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    }
+  ]
+}
