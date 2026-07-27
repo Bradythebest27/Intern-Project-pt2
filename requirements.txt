@@ -1,0 +1,3 @@
+# Install the backend and its development/test dependencies.
+# Dependency versions remain authoritative in backend/pyproject.toml.
+-e ./backend[dev]
