@@ -31,6 +31,6 @@
     "audit": "node scripts/audit.mjs && node scripts/python.mjs -m pip_audit --skip-editable"
   },
   "devDependencies": {
-    "concurrently": "^9.2.1"
+    "concurrently": "^10.0.6"
   }
 }
