@@ -33,7 +33,7 @@ dev = [
   "ruff>=0.12,<1"
 ]
 postgres = ["psycopg[binary]>=3.2,<4"]
-redis = ["redis>=6.2,<7"]
+redis = ["redis>=6.2,<9"]
 
 [tool.hatch.build.targets.wheel]
 packages = ["app"]
